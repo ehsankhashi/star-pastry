@@ -1,0 +1,194 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Star Pastry</title>
+<meta name="claude:search" content="صفحهٔ معرفی شیرینی‌فروشی استار پیستری با عکس بزرگ کیک تمشک و منوی شش‌تایی شیرینی‌ها. A pastel pink bakery landing page in Persian.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Vazirmatn:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#2b2020;--rose:#b58d87;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1f1918;--ink:#f6e9e5}}
+:root[data-theme=dark]{--bg:#1f1918;--ink:#f6e9e5}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}
+header{position:relative;background:linear-gradient(#ae8781,#c49c95 65%,#d5aea7);color:#fff;text-align:center;overflow:hidden}
+nav{max-width:900px;margin:auto;padding:28px 24px;display:flex;justify-content:space-between;align-items:center}
+nav a{color:#fff;text-decoration:none;margin-inline-start:28px;padding-bottom:4px;border-bottom:1px solid transparent}
+nav a:hover,nav a:focus-visible{border-color:#fff}
+h1{font:400 clamp(3.2rem,11vw,6.5rem)/1.2 "Dancing Script",cursive;margin-top:24px}
+header p{font-weight:300;line-height:2;max-width:26em;margin:8px auto 0;padding:0 20px}
+.cake{display:block;width:100%;max-width:960px;margin:20px auto 0;-webkit-mask-image:linear-gradient(transparent,#000 18%),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(transparent,#000 18%),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-composite:intersect}
+.wave{position:absolute;bottom:-1px;left:0;width:100%;height:clamp(20px,5vw,60px);fill:var(--bg)}
+h2{text-align:center;font-weight:400;font-size:1.9rem;margin:36px 0 28px}
+ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:700px;margin:auto;padding:0 20px}
+li{border-radius:14px;padding:8px;color:#2b2020;text-align:center}
+li img{display:block;width:100%;aspect-ratio:192/214;object-fit:cover;border-radius:8px}
+h3{font-weight:400;font-size:1.05rem;padding:12px 0 6px}
+footer{text-align:center;padding:64px 24px 36px;line-height:2.1}
+@media(max-width:560px){ul{grid-template-columns:repeat(2,1fr);overflow:visible;padding:12px 16px 40px}nav a{margin-inline-start:16px}main{overflow:visible}}
+.logo img{display:block;width:120px;height:120px}
+nav div a{font-size:1.05rem;font-weight:600;line-height:2;display:inline-block}
+h2{font-weight:600;line-height:1.8}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track::-webkit-scrollbar{display:none}
+.track section{flex:0 0 100%;min-width:0;scroll-snap-align:start;display:flex;flex-direction:column}
+.track h1{margin:0}.track h2{font-size:clamp(2rem,6vw,3.2rem);margin:8px 0 0}
+.track .cake{margin-top:auto}
+.duo{display:flex;justify-content:center;gap:16px;margin:auto;padding:28px 20px}
+.duo img{width:min(46%,300px);aspect-ratio:192/214;object-fit:cover;border-radius:16px}
+.ctl{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;gap:14px;padding:12px 0 clamp(36px,6vw,70px)}
+.ctl button{background:none;border:0;color:#fff;cursor:pointer;font-size:1.8rem;width:40px;height:40px}
+#dots{display:flex;gap:10px;direction:rtl}#dots button{width:11px;height:11px;border-radius:50%;background:#fff;opacity:.45;font-size:0}#dots button[aria-current=true]{opacity:1}
+li{position:relative;transition:transform .3s,box-shadow .3s;cursor:pointer}
+.ph{position:relative;overflow:hidden;border-radius:8px}
+.ph img{display:block;width:100%;aspect-ratio:192/214;object-fit:cover;border-radius:8px}
+.ph .dots{display:none;position:absolute;bottom:8px;left:0;right:0;justify-content:center;gap:6px}
+.ph .dots span{width:7px;height:7px;border-radius:50%;background:#fff;opacity:.5}
+.ph .dots span.on{opacity:1}
+li.expanded{transform:scale(1.32);z-index:10;box-shadow:0 16px 40px #0006}
+li.expanded .dots{display:flex}
+li .close{display:none;position:absolute;top:6px;right:6px;z-index:5;width:32px;height:32px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:1.25rem;line-height:1;cursor:pointer;align-items:center;justify-content:center;padding:0}
+li.expanded .close{display:flex}
+li:nth-child(3n+1){transform-origin:right}li:nth-child(3n){transform-origin:left}
+@media(max-width:560px){
+  li:nth-child(n){transform-origin:center !important}
+  li.expanded{
+    position:fixed;
+    top:50%;
+    left:50%;
+    width:min(86vw,340px);
+    transform:translate(-50%,-50%);
+    z-index:100;
+    box-shadow:0 24px 60px #000a;
+    margin:0;
+  }
+}
+nav a.logo,nav a.logo:hover,nav a.logo:focus{border:0;padding:0}
+.track .cake{height:clamp(240px,55vh,480px);object-fit:cover;object-position:center}
+@media(max-width:560px){
+  .track .cake{height:clamp(200px,42vh,320px);object-fit:cover;object-position:center 40%}
+  .cake{-webkit-mask-image:linear-gradient(transparent,#000 12%),linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(transparent,#000 12%),linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+}
+header{transition:background-color .6s}
+header h1,header h2,header p,nav a{text-shadow:0 1px 8px #0007}.logo img{filter:drop-shadow(0 1px 4px #0007)}
+</style><script>
+document.addEventListener('error',e=>{const m=e.target;if(m.tagName!=='IMG')return;const next={jpg:'jpeg',jpeg:'png',png:'webp'},s=m.getAttribute('src'),x=s.split('.').pop();if(next[x])m.src=s.slice(0,-x.length)+next[x]},true);
+</script>
+</head><body>
+<header id="home"><nav>
+<div><a href="#home">خانه</a><a href="#menu">منو</a><a href="#about">درباره ما</a></div>
+<span class="logo"><img src="images/logo.png" alt="Star Pastry"></span>
+</nav>
+<div class="slider" aria-label="اسلایدر"><div class="track" id="t">
+<section data-color="#fe7e28"><h1 dir="ltr">Star Pastry</h1><p>کیک و شیرینی خانگی، با خامهٔ لطیف و میوهٔ تازه.</p><img class="cake" src="images/slider/slide-1.jpg" alt="کیک خامه‌ای با تمشک"></section>
+<section data-color="#fcb12d"><h2>تازه از فر</h2><p>کروسان کره‌ای و کاپ‌کیک خامه‌ای برای شروع یک روز خوب.</p><img class="cake" src="images/slider/slide-2.jpg" alt="کروسان"></section>
+<section data-color="#fd7d0c"><h2>وقت کوکی</h2><p>کوکی‌های ترد و خوش‌عطر، همراه چای یا قهوه.</p><img class="cake" src="images/slider/slide-3.jpg" alt="کوکی شکلاتی"></section>
+</div><div class="ctl"><span id="dots"></span></div></div>
+<svg class="wave" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 0Q50 14 100 0V10H0Z"/></svg></header>
+<main id="menu"><h2>منوی ما</h2><ul><li tabindex="0" style="background:#fadfd3" data-folder="images/cupcake" data-count="4"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/cupcake/1.jpg" alt="کاپ‌کیک">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کاپ‌کیک</h3>
+</li><li tabindex="0" style="background:#ecbdb3" data-folder="images/croissant" data-count="4"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/croissant/1.jpg" alt="کروسان">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کروسان</h3>
+</li><li tabindex="0" style="background:#dde6dc" data-folder="images/sugar-cookie" data-count="4"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/sugar-cookie/1.jpg" alt="کوکی پودر قندی">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کوکی پودر قندی</h3>
+</li><li tabindex="0" style="background:#dedcdc" data-folder="images/cake" data-count="4"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/cake/1.jpg" alt="کیک برشی">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کیک برشی</h3>
+</li><li tabindex="0" style="background:#fbf0d8" data-folder="images/chocolate-cookie" data-count="4"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/chocolate-cookie/1.jpg" alt="کوکی شکلاتی">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کوکی شکلاتی</h3>
+</li><li tabindex="0" style="background:#f5c2bb" data-folder="images/raisin-cookie" data-count="4"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/raisin-cookie/1.jpg" alt="کوکی کشمشی">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کوکی کشمشی</h3>
+</li></ul></main>
+<footer id="about"><h2>درباره ما</h2><p>در استار پیستری شیرینی را با حوصله و مواد اولیهٔ خوب می‌پزیم.</p></footer>
+<script>
+const t=document.getElementById('t'),S=[...t.children],D=document.getElementById('dots');let i=0,hold=false;
+function go(n){i=(n+S.length)%S.length;t.scrollTo({left:-i*t.clientWidth,behavior:'smooth'});mark()}
+function mark(){[...D.children].forEach((d,k)=>d.setAttribute('aria-current',k===i))}
+S.forEach((_,k)=>{const d=document.createElement('button');d.setAttribute('aria-label','اسلاید '+(k+1));d.onclick=()=>go(k);D.append(d)});
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>go(i+ +b.dataset.d));
+t.addEventListener('scroll',()=>{i=Math.round(Math.abs(t.scrollLeft)/t.clientWidth);mark()});
+const sl=t.parentElement;['pointerenter','focusin','touchstart'].forEach(e=>sl.addEventListener(e,()=>hold=true));['pointerleave','focusout','touchend'].forEach(e=>sl.addEventListener(e,()=>hold=false));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>hold||go(i+1),5000);
+mark();
+
+// مدیریت بزرگ شدن کارت محصول و اسلایدر عکس‌ها
+(()=>{
+  const cards = [...document.querySelectorAll('main li[tabindex]')];
+  cards.forEach(li=>{
+    const img = li.querySelector('.ph>img');
+    const dots = [...li.querySelectorAll('.dots span')];
+    const folder = li.dataset.folder;
+    const count = +li.dataset.count || 4;
+    let idx = 0;
+
+    function show(i){
+      idx = (i + count) % count;
+      img.src = folder + '/' + (idx+1) + '.jpg';
+      dots.forEach((d,k)=>d.classList.toggle('on', k===idx));
+    }
+
+    // تا وقتی کارت باز است عکس‌ها خودکار عوض می‌شوند (هر ۲ ثانیه)
+    let timer;
+    function autoplay(){
+      clearInterval(timer);
+      if(li.classList.contains('expanded')) timer = setInterval(()=>show(idx+1), 2000);
+    }
+    new MutationObserver(autoplay).observe(li, {attributes:true, attributeFilter:['class']});
+
+    // سوایپ ساده روی عکس
+    let sx=0;
+    img.addEventListener('touchstart', e=>{sx=e.touches[0].clientX},{passive:true});
+    img.addEventListener('touchend', e=>{
+      const dx = e.changedTouches[0].clientX - sx;
+      if(Math.abs(dx)>40){ show(idx + (dx<0?1:-1)); autoplay(); }
+    });
+
+    const closeBtn = li.querySelector('.close');
+    if(closeBtn) closeBtn.addEventListener('click', e=>{
+      e.stopPropagation();
+      li.classList.remove('expanded');
+    });
+
+    li.addEventListener('click', e=>{
+      if(e.target.closest('.close')) return;
+      const was = li.classList.contains('expanded');
+      cards.forEach(c=>c.classList.remove('expanded'));
+      if(!was) li.classList.add('expanded');
+    });
+  });
+
+  // کلیک بیرون → بستن
+  document.addEventListener('click', e=>{
+    if(!e.target.closest('main li')) cards.forEach(c=>c.classList.remove('expanded'));
+  });
+})();
+
+</script><script>
+// رنگ پس‌زمینه از قسمت مرکزی بالای عکس برداشته می‌شود (برای عکس‌هایی که لبه نرم دارند). اگر نشود از data-color استفاده می‌شود
+(()=>{const hd=document.querySelector('header'),tr=document.getElementById('t'),sec=[...tr.children];
+function pick(img){try{const c=document.createElement('canvas');c.width=c.height=40;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(img,0,0,40,40);
+const d=x.getImageData(0,0,40,40).data,p=[[],[],[]];
+// نمونه‌برداری از ناحیه مرکزی بالا (نه لبه‌های خیلی بیرونی که وینیت دارند)
+for(let y=4;y<16;y++)for(let i=6;i<34;i++){
+  for(let k=0;k<3;k++)p[k].push(d[(y*40+i)*4+k]);
+}
+return 'rgb('+p.map(a=>a.sort((m,n)=>m-n)[a.length>>1])+')'}catch(e){return null}}
+function paint(){const s=sec[Math.min(sec.length-1,Math.round(Math.abs(tr.scrollLeft)/tr.clientWidth)||0)],img=s.querySelector('img');
+hd.style.background=(img.naturalWidth&&pick(img))||s.dataset.color}
+tr.addEventListener('scroll',paint);sec.forEach(s=>s.querySelector('img').addEventListener('load',paint));paint()})();
+</script>
+</body></html>
