@@ -1,0 +1,271 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Star Pastry</title>
+<meta name="claude:search" content="صفحهٔ معرفی شیرینی‌فروشی استار پیستری با عکس بزرگ کیک تمشک و منوی شش‌تایی شیرینی‌ها. A pastel pink bakery landing page in Persian.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Vazirmatn:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#2b2020;--rose:#b58d87;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1f1918;--ink:#f6e9e5}}
+:root[data-theme=dark]{--bg:#1f1918;--ink:#f6e9e5}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}
+header{position:relative;background:linear-gradient(#ae8781,#c49c95 65%,#d5aea7);color:#fff;text-align:center;overflow:hidden}
+nav{max-width:900px;margin:auto;padding:28px 24px;display:flex;justify-content:space-between;align-items:center}
+nav a{color:#fff;text-decoration:none;margin-inline-start:28px;padding-bottom:4px;border-bottom:1px solid transparent}
+nav a:hover,nav a:focus-visible{border-color:#fff}
+h1{font:400 clamp(3.2rem,11vw,6.5rem)/1.2 "Dancing Script",cursive;margin-top:24px}
+header p{font-weight:300;line-height:2;max-width:26em;margin:8px auto 0;padding:0 20px}
+.cake{display:block;width:100%;max-width:960px;margin:20px auto 0;-webkit-mask-image:linear-gradient(transparent,#000 18%),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(transparent,#000 18%),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-composite:intersect}
+.wave{position:absolute;bottom:-1px;left:0;width:100%;height:clamp(20px,5vw,60px);fill:var(--bg)}
+h2{text-align:center;font-weight:400;font-size:1.9rem;margin:36px 0 28px}
+ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:700px;margin:auto;padding:0 20px}
+li{border-radius:14px;padding:8px;color:#2b2020;text-align:center}
+li img{display:block;width:100%;aspect-ratio:192/214;object-fit:cover;border-radius:8px}
+h3{font-weight:400;font-size:1.05rem;padding:12px 0 6px}
+footer{text-align:center;padding:64px 24px 36px;line-height:2.1}
+@media(max-width:560px){ul{grid-template-columns:repeat(2,1fr);overflow:visible;padding:12px 16px 40px}nav a{margin-inline-start:16px}main{overflow:visible}}
+.logo img{display:block;width:120px;height:120px}
+nav div a{font-size:1.05rem;font-weight:600;line-height:2;display:inline-block}
+h2{font-weight:600;line-height:1.8}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track::-webkit-scrollbar{display:none}
+.track section{flex:0 0 100%;min-width:0;scroll-snap-align:start;display:flex;flex-direction:column}
+.track h1{margin:0}.track h2{font-size:clamp(2rem,6vw,3.2rem);margin:8px 0 0}
+.track .cake{margin-top:auto}
+.duo{display:flex;justify-content:center;gap:16px;margin:auto;padding:28px 20px}
+.duo img{width:min(46%,300px);aspect-ratio:192/214;object-fit:cover;border-radius:16px}
+.ctl{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;gap:14px;padding:12px 0 clamp(36px,6vw,70px)}
+.ctl button{background:none;border:0;color:#fff;cursor:pointer;font-size:1.8rem;width:40px;height:40px}
+#dots{display:flex;gap:10px;direction:rtl}#dots button{width:11px;height:11px;border-radius:50%;background:#fff;opacity:.45;font-size:0}#dots button[aria-current=true]{opacity:1}
+li{position:relative;transition:transform .3s,box-shadow .3s;cursor:pointer}
+.ph{position:relative;overflow:hidden;border-radius:8px}
+.ph img{display:block;width:100%;aspect-ratio:192/214;object-fit:cover;border-radius:8px}
+.ph .dots{display:none;position:absolute;bottom:8px;left:0;right:0;justify-content:center;gap:6px}
+.ph .dots span{width:7px;height:7px;border-radius:50%;background:#fff;opacity:.5}
+.ph .dots span.on{opacity:1}
+li.expanded{transform:scale(1.32);z-index:10;box-shadow:0 16px 40px #0006}
+li.expanded .dots{display:flex}
+li .close{display:none;position:absolute;top:6px;right:6px;z-index:5;width:32px;height:32px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:1.25rem;line-height:1;cursor:pointer;align-items:center;justify-content:center;padding:0}
+li.expanded .close{display:flex}
+li:nth-child(3n+1){transform-origin:right}li:nth-child(3n){transform-origin:left}
+@media(max-width:560px){
+  li:nth-child(n){transform-origin:center !important}
+  li.expanded{
+    position:fixed;
+    top:50%;
+    left:50%;
+    width:min(86vw,340px);
+    transform:translate(-50%,-50%);
+    z-index:100;
+    box-shadow:0 24px 60px #000a;
+    margin:0;
+  }
+}
+nav a.logo,nav a.logo:hover,nav a.logo:focus{border:0;padding:0}
+.track .cake{height:clamp(240px,55vh,480px);object-fit:cover;object-position:center}
+@media(max-width:560px){
+  .track .cake{height:clamp(200px,42vh,320px);object-fit:cover;object-position:center 40%}
+  .cake{-webkit-mask-image:linear-gradient(transparent,#000 12%),linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(transparent,#000 12%),linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+}
+header{transition:background-color .6s}
+header h1,header h2,header p,nav a{text-shadow:0 1px 8px #0007}.logo img{filter:drop-shadow(0 1px 4px #0007)}
+/* در گوشی کل عکس اسلاید بدون برش دیده می‌شود */
+@media(max-width:560px){
+  .track .cake{height:auto;max-height:50vh;object-fit:contain;object-position:center;
+    -webkit-mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent),linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);
+    mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent),linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+}
+</style><script>
+document.addEventListener('error',e=>{const m=e.target;if(m.tagName!=='IMG')return;const next={jpg:'jpeg',jpeg:'png',png:'webp'},s=m.getAttribute('src'),x=s.split('.').pop();if(next[x])m.src=s.slice(0,-x.length)+next[x]},true);
+</script>
+</head><body>
+<header id="home"><nav>
+<div><a href="#home">خانه</a><a href="#menu">منو</a><a href="#about">درباره ما</a></div>
+<span class="logo"><img src="images/logo.png" alt="Star Pastry"></span>
+</nav>
+<div class="slider" aria-label="اسلایدر"><div class="track" id="t">
+<section data-color="#fe7e28"><h1 dir="ltr">Star Pastry</h1><p>کیک و شیرینی خانگی، با خامهٔ لطیف و میوهٔ تازه.</p><img class="cake" src="images/slider/slide-1.jpg" alt="کیک خامه‌ای با تمشک"></section>
+<section data-color="#fcb12d"><h2>تازه از فر</h2><p>کروسان کره‌ای و کاپ‌کیک خامه‌ای برای شروع یک روز خوب.</p><img class="cake" src="images/slider/slide-2.jpg" alt="کروسان"></section>
+<section data-color="#fd7d0c"><h2>وقت کوکی</h2><p>کوکی‌های ترد و خوش‌عطر، همراه چای یا قهوه.</p><img class="cake" src="images/slider/slide-3.jpg" alt="کوکی شکلاتی"></section>
+</div><div class="ctl"><span id="dots"></span></div></div>
+<svg class="wave" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 0Q50 14 100 0V10H0Z"/></svg></header>
+<main id="menu"><h2>منوی ما</h2><ul><li tabindex="0" style="background:#fadfd3" data-folder="images/item-1"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/item-1/1.jpg" alt="کاپ‌کیک">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کاپ‌کیک</h3>
+</li><li tabindex="0" style="background:#ecbdb3" data-folder="images/item-2"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/item-2/1.jpg" alt="کروسان">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کروسان</h3>
+</li><li tabindex="0" style="background:#dde6dc" data-folder="images/item-3"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/item-3/1.jpg" alt="کوکی پودر قندی">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کوکی پودر قندی</h3>
+</li><li tabindex="0" style="background:#dedcdc" data-folder="images/item-4"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/item-4/1.jpg" alt="کیک برشی">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کیک برشی</h3>
+</li><li tabindex="0" style="background:#fbf0d8" data-folder="images/item-5"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/item-5/1.jpg" alt="کوکی شکلاتی">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کوکی شکلاتی</h3>
+</li><li tabindex="0" style="background:#f5c2bb" data-folder="images/item-6"><button class="close" aria-label="بستن" type="button">×</button><div class="ph">
+<img src="images/item-6/1.jpg" alt="کوکی کشمشی">
+<div class="dots"><span class="on"></span><span></span><span></span><span></span></div>
+</div>
+<h3>کوکی کشمشی</h3>
+</li></ul></main>
+<footer id="about"><h2>درباره ما</h2><p>در استار پیستری شیرینی را با حوصله و مواد اولیهٔ خوب می‌پزیم.</p></footer>
+<script>
+(()=>{
+const $=(q,el=document)=>el.querySelector(q), $$=(q,el=document)=>[...el.querySelectorAll(q)];
+const t=$('#t'),D=$('#dots'),hd=$('header'),ul=$('main ul');
+let i=0,hold=false;
+const clean=v=>String(v??'').trim();
+// عکس را با هر کدام از پسوندها پیدا می‌کند
+const find=(base,exts=['jpg','jpeg','png','webp'])=>new Promise(done=>{
+  if(!exts.length) return done(null);
+  const m=new Image();
+  m.onload=()=>done(m.getAttribute('src'));
+  m.onerror=()=>find(base,exts.slice(1)).then(done);
+  m.src=base+'.'+exts[0];
+});
+
+/* اسلایدر */
+const index=()=>Math.round(Math.abs(t.scrollLeft)/t.clientWidth)||0;
+function mark(){[...D.children].forEach((d,k)=>d.setAttribute('aria-current',k===i))}
+function go(n){const len=t.children.length;i=(n+len)%len;t.scrollTo({left:-i*t.clientWidth,behavior:'smooth'});mark()}
+function makeDots(){D.replaceChildren(...[...t.children].map((_,k)=>{const d=document.createElement('button');d.setAttribute('aria-label','اسلاید '+(k+1));d.onclick=()=>go(k);return d}));mark()}
+// رنگ پس‌زمینه از لبهٔ بالای عکس گرفته می‌شود: همان نوار در یک بوم ۱×۱ کشیده و کل سربرگ را پر می‌کند.
+// چون رنگ «خوانده» نمی‌شود، روی فایل محلی هم کار می‌کند.
+const bg=document.createElement('canvas');bg.width=bg.height=1;bg.setAttribute('aria-hidden','true');
+bg.style.cssText='position:absolute;inset:0;width:100%;height:100%;z-index:-1';
+hd.style.isolation='isolate';hd.prepend(bg);
+function paint(){
+  const s=t.children[Math.min(t.children.length-1,index())],img=$('img',s),x=bg.getContext('2d');
+  hd.style.background=s.dataset.color; // تا وقتی عکس آماده شود
+  bg.hidden=!(img&&img.naturalWidth&&img.clientWidth);
+  if(bg.hidden) return;
+  const W=img.naturalWidth,H=img.naturalHeight,scale=Math.max(img.clientWidth/W,img.clientHeight/H);
+  const w=img.clientWidth/scale,h=img.clientHeight/scale; // بخشی از عکس که دیده می‌شود
+  const posY=parseFloat(getComputedStyle(img).objectPosition.split(' ')[1])/100;
+  x.imageSmoothingQuality='high';
+  x.drawImage(img,(W-w)/2+w*.1,(H-h)*posY+h*.08,w*.8,h*.12,0,0,1,1);
+}
+addEventListener('resize',paint);
+t.addEventListener('scroll',()=>{i=index();mark();paint()});
+t.addEventListener('load',paint,true);
+const sl=t.parentElement;['pointerenter','focusin','touchstart'].forEach(e=>sl.addEventListener(e,()=>hold=true));['pointerleave','focusout','touchend'].forEach(e=>sl.addEventListener(e,()=>hold=false));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>hold||go(i+1),5000);
+
+/* کارت محصولات */
+const closeAll=()=>$$('li',ul).forEach(c=>c.classList.remove('expanded'));
+function setup(li){
+  const img=$('.ph>img',li),box=$('.dots',li);
+  let photos=[img.getAttribute('src')],idx=0,timer,sx=0;
+  const show=n=>{idx=(n+photos.length)%photos.length;img.src=photos[idx];[...box.children].forEach((d,k)=>d.classList.toggle('on',k===idx))};
+  const autoplay=()=>{
+    clearInterval(timer);
+    if(li.classList.contains('expanded')) timer=setInterval(()=>show(idx+1),2000);
+    else if(idx) show(0);
+  };
+  // عکس‌های 1 و 2 و 3 و ... را تا جایی که وجود دارند پیدا می‌کند
+  (async()=>{
+    const found=[];
+    for(let n=1;n<=12;n++){const src=await find(li.dataset.folder+'/'+n);if(!src)break;found.push(src)}
+    if(found.length) photos=found;
+    box.replaceChildren(...photos.map(()=>document.createElement('span')));
+    show(0);
+  })();
+  new MutationObserver(autoplay).observe(li,{attributes:true,attributeFilter:['class']});
+  img.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+  img.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40){show(idx+(dx<0?1:-1));autoplay()}});
+  li.addEventListener('click',e=>{
+    const was=li.classList.contains('expanded');
+    closeAll();
+    if(!was&&!e.target.closest('.close')) li.classList.add('expanded');
+  });
+}
+document.addEventListener('click',e=>{if(!e.target.closest('main li'))closeAll()});
+
+/* ساختن اسلایدها و محصولات از ردیف‌های اکسل */
+function buildSlides(rows){
+  const colors=$$('section',t).map(s=>s.dataset.color);
+  const alts=$$('.cake',t).map(m=>m.alt);
+  t.replaceChildren(...rows.map(([n,title,text],k)=>{
+    const s=document.createElement('section'),h=document.createElement(k?'h2':'h1'),p=document.createElement('p'),num=clean(n)||k+1;
+    s.dataset.color=colors[k%colors.length];
+    h.dir='auto';h.textContent=clean(title);p.textContent=clean(text);
+    s.append(h,p);
+    const img=document.createElement('img');img.className='cake';img.alt=clean(title)||alts[k]||'';
+    s.append(img);
+    find('images/slider/slide-'+num).then(src=>{if(src)img.src=src;else img.style.visibility='hidden'});
+    return s;
+  }));
+  i=0;makeDots();paint();
+}
+function buildProducts(rows){
+  const old=$$('li',ul),colors=old.map(li=>li.style.background);
+  ul.replaceChildren(...rows.map(([code,name],k)=>{
+    const li=old[0].cloneNode(true),id=clean(code)||'item-'+(k+1);
+    li.classList.remove('expanded');
+    li.style.background=colors[k%colors.length];
+    li.dataset.folder='images/'+id;
+    const img=$('.ph>img',li);img.src='images/'+id+'/1.jpg';img.alt=clean(name);
+    $('.dots',li).replaceChildren();
+    $('h3',li).textContent=clean(name);
+    setup(li);
+    return li;
+  }));
+}
+
+makeDots();paint();
+const plain=()=>$$('li',ul).forEach(setup);
+function apply(buffer){
+  const wb=XLSX.read(buffer,{type:'array'});
+  const rows=name=>wb.Sheets[name]?XLSX.utils.sheet_to_json(wb.Sheets[name],{header:1,raw:false}).slice(1).filter(r=>r.some(clean)):[];
+  const slides=rows('اسلایدها'),items=rows('محصولات');
+  if(slides.length) buildSlides(slides);
+  if(items.length) buildProducts(items);
+  return items.length;
+}
+// وقتی صفحه مستقیم از کامپیوتر باز شود، اکسل باید با دکمه انتخاب شود (این دکمه روی سایت دیده نمی‌شود)
+function localMode(){
+  const label=document.createElement('label'),input=document.createElement('input');
+  label.textContent='انتخاب فایل اکسل';
+  label.style.cssText='position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:16px;z-index:200;background:#2b2020;color:#fff;padding:10px 18px;border-radius:24px;cursor:pointer';
+  input.type='file';input.accept='.xlsx';input.hidden=true;
+  label.append(input);document.body.append(label);
+  input.onchange=async()=>{
+    const file=input.files[0]; if(!file) return;
+    try{
+      const bytes=new Uint8Array(await file.arrayBuffer());
+      if(!apply(bytes)) plain();
+      try{localStorage.setItem('content',JSON.stringify([...bytes]))}catch(e){}
+    }catch(e){alert('فایل اکسل خوانده نشد.')}
+    input.value='';
+  };
+  let done=false;
+  try{const saved=localStorage.getItem('content'); if(saved) done=apply(new Uint8Array(JSON.parse(saved)))}catch(e){}
+  if(!done) plain();
+}
+async function load(){
+  if(location.protocol==='file:') return localMode();
+  try{
+    const res=await fetch('content.xlsx',{cache:'no-store'});
+    if(!res.ok) throw res.status;
+    if(!apply(await res.arrayBuffer())) plain();
+  }catch(e){console.warn('content.xlsx',e);plain()}
+}
+const lib=document.createElement('script');
+lib.src='https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';
+lib.onload=load;
+lib.onerror=()=>$$('li',ul).forEach(setup);
+document.body.append(lib);
+})();
+</script>
+</body></html>
